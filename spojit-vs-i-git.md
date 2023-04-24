@@ -1,0 +1,1 @@
+cmd u mapi otvorim naredbveni redak i napisemo git clone i link
